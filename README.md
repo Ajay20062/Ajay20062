@@ -8,7 +8,7 @@
 ## 🧠 Skills
 
 - 🌐 Frontend: HTML, CSS, JavaScript, Java
-- ⚙️ Backend: Node.js, Express.js
+- ⚙️ Backend: Node.js
 - 🗄️ Database: MYSQL
 - 🛠️ Tools: Git, GitHub, VS Code
 
